@@ -47,8 +47,45 @@ export const experiences = [
   },
 ];
 
-// ─── Projects (Order: Applauz → CommunityCollab → QuantEdge) ─────────────────
+// ─── Projects (Order: AgentGuard → AURA → Applauz → CommunityCollab → QuantEdge)
 export const projects = [
+  {
+    slug: "agentguard",
+    name: "AgentGuard",
+    subtitle: "Security & Audit Layer for AI Agents",
+    date: "Nov 2026",
+    description:
+      "A deny-by-default gateway that enforces policy, risk scoring, and human approvals on every tool call made by AI coding agents, with tamper-evident audit logs anchored on-chain.",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Solidity",
+      "Next.js",
+      "MCP",
+      "LangGraph",
+    ],
+    github: "https://github.com/Akshat453/ai-agent-audit-gateway",
+    live: "",
+  },
+  {
+    slug: "aura",
+    name: "AURA",
+    subtitle: "AI Voice Assistant for Professors",
+    date: "Oct 2026 — Nov 2026",
+    description:
+      "An English/Hindi voice assistant with a push-to-talk browser UI that answers from cited documents and manages timetables, reminders, and notes through voice-confirmed actions.",
+    technologies: [
+      "Node.js",
+      "Express",
+      "SQLite",
+      "WebSocket",
+      "whisper.cpp",
+      "Gemini",
+    ],
+    github: "https://github.com/Akshat453/AURA",
+    live: "",
+  },
   {
     slug: "applauz",
     name: "Applauz",
@@ -134,19 +171,38 @@ export const leadership = {
 export const skillCategories = [
   {
     title: "Programming Languages",
-    items: ["C++", "Python", "JavaScript", "SQL", "Streamlit", "Plotly"],
+    items: ["Python", "C++", "JavaScript", "TypeScript", "SQL", "Solidity"],
   },
   {
     title: "Frameworks & Libraries",
-    items: ["React.js", "Node.js", "Express.js", "Django"],
+    items: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "Next.js",
+      "Django REST Framework",
+      "FastAPI",
+      "Prisma",
+      "Socket.IO",
+    ],
   },
   {
     title: "Databases",
-    items: ["MongoDB", "PostgreSQL", "Parquet"],
+    items: ["MongoDB", "PostgreSQL", "SQLite"],
   },
   {
     title: "AI / GenAI",
-    items: ["Retrieval-Augmented Generation (RAG)", "Qdrant", "LLMs"],
+    items: [
+      "AI Agents",
+      "LangGraph",
+      "Model Context Protocol (MCP)",
+      "Retrieval-Augmented Generation (RAG)",
+      "Qdrant",
+      "LLMs",
+      "whisper.cpp",
+      "Gemini API",
+    ],
   },
   {
     title: "Tools & Platforms",
@@ -156,8 +212,11 @@ export const skillCategories = [
       "Postman",
       "CI/CD",
       "Docker",
-      "Apache Kafka",
-      "Apache Spark",
+      "Jest",
+      "Pytest",
+      "Playwright",
+      "Foundry",
+      "GitHub Actions",
     ],
   },
   {
